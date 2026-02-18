@@ -1,0 +1,4 @@
+backend/serviceAccountKey.json
+backend/__pycache__
+.DS_Store
+backend/routes/__pycache__

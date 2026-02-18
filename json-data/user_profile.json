@@ -1,0 +1,50 @@
+[
+  {
+    "owner_name": "Amit Verma",
+    "company_name": "Verma Traders",
+    "gst_number": "29ABCDE1234F1Z5",
+    "company_type": "small",
+    "company_product": "Handcrafted Furniture",
+    "location": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "email": "amit.verma@gmail.com",
+    "uid": null,
+    "created_at": "2025-07-23T10:00:00Z",
+    "updated_at": "2025-07-23T10:00:00Z"
+  },
+  {
+    "owner_name": "Sara Khan",
+    "company_name": "Khan Organic Exports",
+    "gst_number": "27AAACX7890P1Z6",
+    "company_type": "medium",
+    "company_product": "Organic Spices",
+    "location": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "email": "sara.khan@gmail.com",
+    "uid": null,
+    "created_at": "2025-07-22T14:30:00Z",
+    "updated_at": "2025-07-22T14:30:00Z"
+  },
+  {
+    "owner_name": "Ravi Patel",
+    "company_name": "Patel Textiles",
+    "gst_number": "24AABCP1234E1Z8",
+    "company_type": "small",
+    "company_product": "Cotton Fabrics",
+    "location": {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "email": "ravi.patel@gmail.com",
+    "uid": null,
+    "created_at": "2025-07-21T09:45:00Z",
+    "updated_at": "2025-07-21T09:45:00Z"
+  }
+]

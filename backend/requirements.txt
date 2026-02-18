@@ -1,0 +1,9 @@
+Flask
+firebase-admin
+bcrypt
+flask-cors
+pandas
+matplotlib
+faker
+Prophet
+scikit-learn

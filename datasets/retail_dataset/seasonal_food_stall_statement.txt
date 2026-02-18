@@ -1,0 +1,251 @@
+Date	Description	Category	Transaction Type	Amount
+26-07-24	Sales Revenue transaction	Sales Revenue	Credit	1848.83
+30-07-24	Vendor Payment transaction	Vendor Payment	Debit	966.11
+31-07-24	Rent transaction	Rent	Debit	723.08
+05-08-24	Sales Revenue transaction	Sales Revenue	Credit	257.88
+05-08-24	Sales Revenue transaction	Sales Revenue	Credit	908.91
+08-08-24	Dividends transaction	Dividends	Credit	523.62
+09-08-24	Vendor Payment transaction	Vendor Payment	Debit	1354.86
+11-08-24	Vendor Payment transaction	Vendor Payment	Debit	1064.35
+11-08-24	Maintenance transaction	Maintenance	Debit	1098.72
+11-08-24	Sales Revenue transaction	Sales Revenue	Credit	673.61
+13-08-24	Fines transaction	Fines	Debit	731.79
+14-08-24	Sales Revenue transaction	Sales Revenue	Credit	518.95
+15-08-24	Sales Revenue transaction	Sales Revenue	Credit	785.27
+18-08-24	Bonuses transaction	Bonuses	Credit	733.96
+18-08-24	Sales Revenue transaction	Sales Revenue	Credit	494.94
+21-08-24	Sales Revenue transaction	Sales Revenue	Credit	1030.18
+21-08-24	Sales Revenue transaction	Sales Revenue	Credit	1042.62
+23-08-24	Dividends transaction	Dividends	Credit	848.47
+23-08-24	Sales Revenue transaction	Sales Revenue	Credit	542.33
+29-08-24	Sales Revenue transaction	Sales Revenue	Credit	1948.94
+29-08-24	Sales Revenue transaction	Sales Revenue	Credit	1651.12
+31-08-24	Vendor Payment transaction	Vendor Payment	Debit	1029.34
+01-09-24	Utilities transaction	Utilities	Debit	1323.99
+03-09-24	Vendor Payment transaction	Vendor Payment	Debit	1477.84
+04-09-24	Sales Revenue transaction	Sales Revenue	Credit	673.08
+04-09-24	Sales Revenue transaction	Sales Revenue	Credit	773.28
+04-09-24	Utilities transaction	Utilities	Debit	886.74
+05-09-24	Rent transaction	Rent	Debit	266.35
+05-09-24	Rent transaction	Rent	Debit	819.87
+06-09-24	Vendor Payment transaction	Vendor Payment	Debit	889.53
+08-09-24	Vendor Payment transaction	Vendor Payment	Debit	1424.65
+09-09-24	Sales Revenue transaction	Sales Revenue	Credit	810.5
+11-09-24	Utilities transaction	Utilities	Debit	305.61
+15-09-24	Vendor Payment transaction	Vendor Payment	Debit	1476.91
+15-09-24	Bonuses transaction	Bonuses	Credit	1655
+16-09-24	Rent transaction	Rent	Debit	1123.91
+17-09-24	Sales Revenue transaction	Sales Revenue	Credit	1170.75
+18-09-24	Sales Revenue transaction	Sales Revenue	Credit	1376.5
+20-09-24	Sales Revenue transaction	Sales Revenue	Credit	1178.59
+21-09-24	Maintenance transaction	Maintenance	Debit	292.38
+25-09-24	Sales Revenue transaction	Sales Revenue	Credit	1659.16
+27-09-24	Vendor Payment transaction	Vendor Payment	Debit	561.7
+28-09-24	Rent transaction	Rent	Debit	175.41
+29-09-24	Vendor Payment transaction	Vendor Payment	Debit	367.96
+30-09-24	Utilities transaction	Utilities	Debit	784.42
+30-09-24	Vendor Payment transaction	Vendor Payment	Debit	1126.03
+01-10-24	Fines transaction	Fines	Debit	1072.92
+02-10-24	Utilities transaction	Utilities	Debit	1297.81
+05-10-24	Marketing transaction	Marketing	Debit	1127.57
+05-10-24	Vendor Payment transaction	Vendor Payment	Debit	227.52
+08-10-24	Sales Revenue transaction	Sales Revenue	Credit	1709.04
+09-10-24	Sales Revenue transaction	Sales Revenue	Credit	1474.45
+09-10-24	Vendor Payment transaction	Vendor Payment	Debit	558.16
+09-10-24	Maintenance transaction	Maintenance	Debit	376.32
+10-10-24	Vendor Payment transaction	Vendor Payment	Debit	1127.4
+13-10-24	Rent transaction	Rent	Debit	1228.65
+15-10-24	Bonuses transaction	Bonuses	Credit	1722.76
+19-10-24	Vendor Payment transaction	Vendor Payment	Debit	1112.8
+20-10-24	Sales Revenue transaction	Sales Revenue	Credit	681.26
+21-10-24	Vendor Payment transaction	Vendor Payment	Debit	687.25
+24-10-24	Bonuses transaction	Bonuses	Credit	1498.87
+25-10-24	Dividends transaction	Dividends	Credit	1472.27
+29-10-24	Sales Revenue transaction	Sales Revenue	Credit	1964.32
+31-10-24	Vendor Payment transaction	Vendor Payment	Debit	1052.5
+01-11-24	Maintenance transaction	Maintenance	Debit	1393.84
+01-11-24	Vendor Payment transaction	Vendor Payment	Debit	742.93
+02-11-24	Sales Revenue transaction	Sales Revenue	Credit	1461.36
+08-11-24	Utilities transaction	Utilities	Debit	140.57
+08-11-24	Utilities transaction	Utilities	Debit	1318.59
+09-11-24	Vendor Payment transaction	Vendor Payment	Debit	1036.87
+09-11-24	Vendor Payment transaction	Vendor Payment	Debit	1442.03
+10-11-24	Vendor Payment transaction	Vendor Payment	Debit	92.33
+10-11-24	Utilities transaction	Utilities	Debit	847.84
+12-11-24	Sales Revenue transaction	Sales Revenue	Credit	890.58
+13-11-24	Sales Revenue transaction	Sales Revenue	Credit	1426.29
+14-11-24	Sales Revenue transaction	Sales Revenue	Credit	632.68
+15-11-24	Sales Revenue transaction	Sales Revenue	Credit	1504.26
+16-11-24	Utilities transaction	Utilities	Debit	890.12
+17-11-24	Vendor Payment transaction	Vendor Payment	Debit	1248.08
+18-11-24	Fines transaction	Fines	Debit	117.48
+19-11-24	Sales Revenue transaction	Sales Revenue	Credit	1075.21
+19-11-24	Marketing transaction	Marketing	Debit	500.95
+22-11-24	Rent transaction	Rent	Debit	835.89
+23-11-24	Sales Revenue transaction	Sales Revenue	Credit	1865.47
+27-11-24	Sales Revenue transaction	Sales Revenue	Credit	1640.38
+30-11-24	Vendor Payment transaction	Vendor Payment	Debit	293
+01-12-24	Sales Revenue transaction	Sales Revenue	Credit	1871.44
+01-12-24	Bonuses transaction	Bonuses	Credit	202.82
+02-12-24	Rent transaction	Rent	Debit	248.27
+04-12-24	Rent transaction	Rent	Debit	680.97
+04-12-24	Vendor Payment transaction	Vendor Payment	Debit	444.09
+04-12-24	Vendor Payment transaction	Vendor Payment	Debit	216.57
+04-12-24	Fines transaction	Fines	Debit	762.26
+08-12-24	Utilities transaction	Utilities	Debit	1353.97
+12-12-24	Dividends transaction	Dividends	Credit	1201.22
+13-12-24	Sales Revenue transaction	Sales Revenue	Credit	1634.34
+15-12-24	Utilities transaction	Utilities	Debit	707.91
+15-12-24	Vendor Payment transaction	Vendor Payment	Debit	668.68
+16-12-24	Marketing transaction	Marketing	Debit	355.85
+17-12-24	Utilities transaction	Utilities	Debit	580.46
+17-12-24	Fines transaction	Fines	Debit	391.6
+18-12-24	Sales Revenue transaction	Sales Revenue	Credit	1066.55
+18-12-24	Sales Revenue transaction	Sales Revenue	Credit	1856.61
+19-12-24	Utilities transaction	Utilities	Debit	709.88
+29-12-24	Sales Revenue transaction	Sales Revenue	Credit	589.5
+29-12-24	Fines transaction	Fines	Debit	1488.37
+29-12-24	Sales Revenue transaction	Sales Revenue	Credit	494.19
+30-12-24	Sales Revenue transaction	Sales Revenue	Credit	1647.06
+31-12-24	Sales Revenue transaction	Sales Revenue	Credit	414.04
+01-01-25	Sales Revenue transaction	Sales Revenue	Credit	708.82
+01-01-25	Utilities transaction	Utilities	Debit	406.18
+03-01-25	Marketing transaction	Marketing	Debit	1003.76
+04-01-25	Maintenance transaction	Maintenance	Debit	1426.96
+04-01-25	Rent transaction	Rent	Debit	1429.14
+05-01-25	Vendor Payment transaction	Vendor Payment	Debit	1375.74
+05-01-25	Sales Revenue transaction	Sales Revenue	Credit	989.51
+08-01-25	Utilities transaction	Utilities	Debit	404.02
+10-01-25	Vendor Payment transaction	Vendor Payment	Debit	1000.7
+11-01-25	Vendor Payment transaction	Vendor Payment	Debit	682.83
+11-01-25	Vendor Payment transaction	Vendor Payment	Debit	119.87
+11-01-25	Fines transaction	Fines	Debit	1296.76
+13-01-25	Rent transaction	Rent	Debit	1191.27
+13-01-25	Bonuses transaction	Bonuses	Credit	888.26
+17-01-25	Sales Revenue transaction	Sales Revenue	Credit	971.61
+18-01-25	Rent transaction	Rent	Debit	993.89
+19-01-25	Fines transaction	Fines	Debit	811.73
+19-01-25	Vendor Payment transaction	Vendor Payment	Debit	729.43
+22-01-25	Marketing transaction	Marketing	Debit	345.78
+26-01-25	Dividends transaction	Dividends	Credit	647.48
+27-01-25	Bonuses transaction	Bonuses	Credit	1735.55
+30-01-25	Sales Revenue transaction	Sales Revenue	Credit	1523.33
+30-01-25	Taxes transaction	Taxes	Debit	707.39
+01-02-25	Rent transaction	Rent	Debit	696.37
+02-02-25	Dividends transaction	Dividends	Credit	1758.62
+05-02-25	Vendor Payment transaction	Vendor Payment	Debit	656.3
+06-02-25	Fines transaction	Fines	Debit	53.45
+08-02-25	Rent transaction	Rent	Debit	757.85
+11-02-25	Sales Revenue transaction	Sales Revenue	Credit	1465.28
+11-02-25	Sales Revenue transaction	Sales Revenue	Credit	154.12
+11-02-25	Vendor Payment transaction	Vendor Payment	Debit	555.04
+12-02-25	Sales Revenue transaction	Sales Revenue	Credit	1592.3
+13-02-25	Dividends transaction	Dividends	Credit	1297.13
+15-02-25	Fines transaction	Fines	Debit	1385.63
+17-02-25	Sales Revenue transaction	Sales Revenue	Credit	275.63
+20-02-25	Maintenance transaction	Maintenance	Debit	60.22
+21-02-25	Vendor Payment transaction	Vendor Payment	Debit	399.91
+21-02-25	Vendor Payment transaction	Vendor Payment	Debit	718.96
+22-02-25	Sales Revenue transaction	Sales Revenue	Credit	1809.79
+22-02-25	Utilities transaction	Utilities	Debit	1127.22
+24-02-25	Maintenance transaction	Maintenance	Debit	1006.8
+25-02-25	Sales Revenue transaction	Sales Revenue	Credit	513.26
+26-02-25	Fines transaction	Fines	Debit	53.31
+27-02-25	Vendor Payment transaction	Vendor Payment	Debit	503.04
+28-02-25	Sales Revenue transaction	Sales Revenue	Credit	795.04
+28-02-25	Sales Revenue transaction	Sales Revenue	Credit	801.36
+28-02-25	Fines transaction	Fines	Debit	1275.49
+03-03-25	Vendor Payment transaction	Vendor Payment	Debit	1436.4
+03-03-25	Taxes transaction	Taxes	Debit	1293.85
+04-03-25	Maintenance transaction	Maintenance	Debit	939.38
+05-03-25	Utilities transaction	Utilities	Debit	231.9
+05-03-25	Sales Revenue transaction	Sales Revenue	Credit	473.21
+07-03-25	Bonuses transaction	Bonuses	Credit	1781.55
+08-03-25	Vendor Payment transaction	Vendor Payment	Debit	1012.95
+09-03-25	Taxes transaction	Taxes	Debit	1010.03
+12-03-25	Sales Revenue transaction	Sales Revenue	Credit	118.92
+12-03-25	Sales Revenue transaction	Sales Revenue	Credit	1516.59
+14-03-25	Sales Revenue transaction	Sales Revenue	Credit	1427.76
+14-03-25	Taxes transaction	Taxes	Debit	338.13
+15-03-25	Fines transaction	Fines	Debit	557.77
+17-03-25	Sales Revenue transaction	Sales Revenue	Credit	533.56
+17-03-25	Sales Revenue transaction	Sales Revenue	Credit	1046.76
+20-03-25	Sales Revenue transaction	Sales Revenue	Credit	1712.06
+20-03-25	Sales Revenue transaction	Sales Revenue	Credit	593.42
+20-03-25	Fines transaction	Fines	Debit	1463.02
+20-03-25	Sales Revenue transaction	Sales Revenue	Credit	485.36
+22-03-25	Maintenance transaction	Maintenance	Debit	816.14
+24-03-25	Fines transaction	Fines	Debit	644.4
+25-03-25	Sales Revenue transaction	Sales Revenue	Credit	970.34
+25-03-25	Sales Revenue transaction	Sales Revenue	Credit	1106.42
+28-03-25	Sales Revenue transaction	Sales Revenue	Credit	312.91
+31-03-25	Sales Revenue transaction	Sales Revenue	Credit	822.13
+02-04-25	Sales Revenue transaction	Sales Revenue	Credit	801.18
+03-04-25	Sales Revenue transaction	Sales Revenue	Credit	978.05
+04-04-25	Taxes transaction	Taxes	Debit	511.04
+05-04-25	Vendor Payment transaction	Vendor Payment	Debit	128.87
+05-04-25	Taxes transaction	Taxes	Debit	79.57
+05-04-25	Vendor Payment transaction	Vendor Payment	Debit	123.4
+07-04-25	Sales Revenue transaction	Sales Revenue	Credit	310.41
+08-04-25	Taxes transaction	Taxes	Debit	63.93
+13-04-25	Dividends transaction	Dividends	Credit	1663
+14-04-25	Vendor Payment transaction	Vendor Payment	Debit	1308.36
+15-04-25	Vendor Payment transaction	Vendor Payment	Debit	732.29
+15-04-25	Rent transaction	Rent	Debit	1173.92
+15-04-25	Utilities transaction	Utilities	Debit	718.87
+17-04-25	Sales Revenue transaction	Sales Revenue	Credit	1981.7
+17-04-25	Sales Revenue transaction	Sales Revenue	Credit	1551.8
+23-04-25	Rent transaction	Rent	Debit	116.3
+24-04-25	Sales Revenue transaction	Sales Revenue	Credit	1613.26
+25-04-25	Dividends transaction	Dividends	Credit	1470.34
+29-04-25	Sales Revenue transaction	Sales Revenue	Credit	546.57
+29-04-25	Sales Revenue transaction	Sales Revenue	Credit	437.56
+30-04-25	Vendor Payment transaction	Vendor Payment	Debit	1174.81
+02-05-25	Sales Revenue transaction	Sales Revenue	Credit	1990.65
+04-05-25	Sales Revenue transaction	Sales Revenue	Credit	236.84
+05-05-25	Vendor Payment transaction	Vendor Payment	Debit	915.48
+06-05-25	Vendor Payment transaction	Vendor Payment	Debit	916.35
+07-05-25	Sales Revenue transaction	Sales Revenue	Credit	1980.99
+08-05-25	Vendor Payment transaction	Vendor Payment	Debit	613.34
+09-05-25	Vendor Payment transaction	Vendor Payment	Debit	754.67
+10-05-25	Marketing transaction	Marketing	Debit	1363.07
+11-05-25	Rent transaction	Rent	Debit	1304.76
+12-05-25	Sales Revenue transaction	Sales Revenue	Credit	937.93
+12-05-25	Bonuses transaction	Bonuses	Credit	954.75
+13-05-25	Marketing transaction	Marketing	Debit	1239.05
+13-05-25	Sales Revenue transaction	Sales Revenue	Credit	893.76
+19-05-25	Sales Revenue transaction	Sales Revenue	Credit	271.23
+22-05-25	Vendor Payment transaction	Vendor Payment	Debit	1426.32
+23-05-25	Vendor Payment transaction	Vendor Payment	Debit	1035.45
+23-05-25	Sales Revenue transaction	Sales Revenue	Credit	676.76
+27-05-25	Sales Revenue transaction	Sales Revenue	Credit	1048.24
+29-05-25	Vendor Payment transaction	Vendor Payment	Debit	1062.81
+29-05-25	Sales Revenue transaction	Sales Revenue	Credit	1365.85
+01-06-25	Vendor Payment transaction	Vendor Payment	Debit	106.3
+04-06-25	Rent transaction	Rent	Debit	1409.06
+04-06-25	Vendor Payment transaction	Vendor Payment	Debit	20.92
+08-06-25	Vendor Payment transaction	Vendor Payment	Debit	488.27
+08-06-25	Utilities transaction	Utilities	Debit	1370.43
+09-06-25	Vendor Payment transaction	Vendor Payment	Debit	656.22
+15-06-25	Sales Revenue transaction	Sales Revenue	Credit	1167.49
+18-06-25	Vendor Payment transaction	Vendor Payment	Debit	619.85
+19-06-25	Sales Revenue transaction	Sales Revenue	Credit	1725.11
+19-06-25	Bonuses transaction	Bonuses	Credit	542.04
+21-06-25	Vendor Payment transaction	Vendor Payment	Debit	690.46
+23-06-25	Rent transaction	Rent	Debit	431.38
+25-06-25	Rent transaction	Rent	Debit	1152.37
+26-06-25	Sales Revenue transaction	Sales Revenue	Credit	973.23
+27-06-25	Sales Revenue transaction	Sales Revenue	Credit	1714.07
+28-06-25	Sales Revenue transaction	Sales Revenue	Credit	959.11
+29-06-25	Bonuses transaction	Bonuses	Credit	1920.06
+29-06-25	Maintenance transaction	Maintenance	Debit	866.22
+30-06-25	Sales Revenue transaction	Sales Revenue	Credit	1730.64
+03-07-25	Rent transaction	Rent	Debit	1448.33
+08-07-25	Marketing transaction	Marketing	Debit	1285.47
+10-07-25	Rent transaction	Rent	Debit	738.11
+11-07-25	Maintenance transaction	Maintenance	Debit	1004.27
+12-07-25	Vendor Payment transaction	Vendor Payment	Debit	183.31
+13-07-25	Sales Revenue transaction	Sales Revenue	Credit	412.97
+18-07-25	Sales Revenue transaction	Sales Revenue	Credit	1187.71
+22-07-25	Sales Revenue transaction	Sales Revenue	Credit	799.95
+22-07-25	Taxes transaction	Taxes	Debit	58.61

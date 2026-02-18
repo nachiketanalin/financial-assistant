@@ -1,0 +1,69 @@
+Date	Type	Category	Description	Amount INR
+01-01-25	Income	Room Booking	January bookings	320000
+01-01-25	Income	Restaurant Sales	F&B revenue - Week 1	65000
+02-01-25	Expenditure	Salaries	Staff salaries - Jan	-180000
+05-01-25	Expenditure	Utility Bills	Electricity & Water	-22000
+08-01-25	Income	Event Hosting	Corporate seminar	95000
+10-01-25	Expenditure	Cleaning Services	Jan contract	-12000
+14-01-25	Expenditure	Food & Beverage Supplies	F&B stock	-27000
+16-01-25	Expenditure	Marketing	Social media ads (ad-hoc)	-10000
+18-01-25	Expenditure	Maintenance	Plumbing repair (ad-hoc)	-15000
+20-01-25	Income	Spa Services	Jan services	17000
+22-01-25	Income	Laundry Services	Room laundry	7000
+28-01-25	Expenditure	Rent	Monthly rent	-70000
+01-02-25	Income	Room Booking	Feb bookings	330000
+01-02-25	Income	Restaurant Sales	F&B revenue - Week 1	66500
+02-02-25	Expenditure	Salaries	Staff salaries - Feb	-180000
+05-02-25	Expenditure	Utility Bills	Electricity & Water	-21700
+07-02-25	Expenditure	Food & Beverage Supplies	F&B stock	-28500
+08-02-25	Income	Event Hosting	Wedding	120000
+15-02-25	Expenditure	Maintenance	AC repair (ad-hoc)	-13000
+18-02-25	Expenditure	Marketing	Google Ads (ad-hoc)	-8000
+20-02-25	Income	Spa Services	Feb services	16000
+25-02-25	Expenditure	Rent	Monthly rent	-70000
+27-02-25	Income	Laundry Services	Laundry	6800
+01-03-25	Income	Room Booking	March bookings	340000
+01-03-25	Income	Restaurant Sales	F&B revenue - Week 1	69000
+02-03-25	Expenditure	Salaries	Staff salaries - Mar	-180000
+05-03-25	Expenditure	Utility Bills	Electricity & Water	-22300
+08-03-25	Income	Event Hosting	Conference	200000
+10-03-25	Expenditure	Cleaning Services	Mar contract	-12000
+15-03-25	Expenditure	Food & Beverage Supplies	F&B stock	-29000
+17-03-25	Expenditure	Equipment	Linens purchase (ad-hoc)	-30000
+20-03-25	Income	Spa Services	Mar services	15500
+21-03-25	Expenditure	Cleaning Services	Deep cleaning (quarterly)	-20000
+25-03-25	Expenditure	Rent	Monthly rent	-70000
+28-03-25	Income	Laundry Services	Laundry	7100
+01-04-25	Income	Room Booking	April bookings	340000
+01-04-25	Income	Restaurant Sales	F&B revenue - Week 1	69500
+02-04-25	Expenditure	Salaries	Staff salaries - Apr	-180000
+05-04-25	Expenditure	Utility Bills	Electricity & Water	-22450
+07-04-25	Income	Event Hosting	Holiday packages	50000
+10-04-25	Expenditure	Maintenance	Lobby renovation (ad-hoc)	-50000
+14-04-25	Expenditure	Staff Bonus	Festival bonus (ad-hoc)	-35000
+15-04-25	Expenditure	Food & Beverage Supplies	F&B stock	-28800
+20-04-25	Income	Spa Services	Apr services	15100
+25-04-25	Expenditure	Rent	Monthly rent	-70000
+28-04-25	Income	Laundry Services	Laundry	7200
+01-05-25	Income	Room Booking	May bookings	275000
+01-05-25	Income	Restaurant Sales	F&B revenue - Week 1	65000
+02-05-25	Expenditure	Salaries	Staff salaries - May	-180000
+05-05-25	Expenditure	Utility Bills	Electricity & Water	-22000
+07-05-25	Income	Event Hosting	Wedd. banquet	250000
+10-05-25	Expenditure	Equipment purchase	New oven (ad-hoc)	-20000
+12-05-25	Expenditure	Maintenance	Emerg. plumbing (ad-hoc)	-15000
+15-05-25	Expenditure	Food & Beverage Supplies	F&B stock	-29200
+20-05-25	Income	Spa Services	May services	15400
+25-05-25	Expenditure	Rent	Monthly rent	-70000
+28-05-25	Income	Laundry Services	Laundry	6800
+01-06-25	Income	Room Booking	June bookings	320000
+01-06-25	Income	Restaurant Sales	F&B revenue - Week 1	67000
+02-06-25	Expenditure	Salaries	Staff salaries - Jun	-180000
+05-06-25	Expenditure	Utility Bills	Electricity & Water	-21000
+08-06-25	Income	Event Hosting	Festival partnership	35000
+08-06-25	Expenditure	Maintenance	Kitchen equipment service (ad-hoc)	-12000
+13-06-25	Expenditure	IT	Website upgrade (ad-hoc)	-15000
+15-06-25	Expenditure	Food & Beverage Supplies	F&B stock	-30000
+20-06-25	Income	Spa Services	June services	15700
+25-06-25	Expenditure	Rent	Monthly rent	-70000
+28-06-25	Income	Laundry Services	Laundry	7000

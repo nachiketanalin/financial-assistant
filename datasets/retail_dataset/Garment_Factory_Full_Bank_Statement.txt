@@ -1,0 +1,201 @@
+Date	Transaction Description	Transaction Type	Category	Amount
+2024-07-02 00:00:00	Festival Bonus - Ganeshotsav	Debit	Bonuses	19257
+2024-07-02 00:00:00	Export Payment - Order #E1001	Credit	Export Income	168044
+2024-07-06 00:00:00	Monthly Rent Payment	Debit	Rent	24546
+2024-07-06 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	12417
+2024-07-06 00:00:00	Wholesale Order - Aarti Garments	Credit	Wholesale Income	97566
+2024-07-06 00:00:00	Raw Materials - Cotton	Debit	Raw Materials	30427
+2024-07-07 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	26605
+2024-07-09 00:00:00	Retail Sale - Online Portal	Credit	Retail Income	67423
+2024-07-12 00:00:00	Electricity Bill	Debit	Utilities	8577
+2024-07-14 00:00:00	Raw Materials - Zippers	Debit	Raw Materials	29169
+2024-07-14 00:00:00	Salary Payment - Staff	Debit	Salaries	120821
+2024-07-18 00:00:00	Salary Payment - Staff	Debit	Salaries	118607
+2024-07-23 00:00:00	Raw Materials - Buttons	Debit	Raw Materials	25963
+2024-07-23 00:00:00	Internet & Software Subscription	Debit	IT & Software	3358
+2024-07-28 00:00:00	Festival Bonus - Ganeshotsav	Debit	Bonuses	19449
+2024-07-29 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	26463
+2024-07-30 00:00:00	Electricity Bill	Debit	Utilities	7727
+2024-08-01 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	17562
+2024-08-04 00:00:00	Order Payment - Global Textiles	Credit	Export Income	152059
+2024-08-05 00:00:00	Salary Payment - Staff	Debit	Salaries	120278
+2024-08-08 00:00:00	Retail Sale - Online Portal	Credit	Retail Income	61567
+2024-08-16 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	13105
+2024-08-18 00:00:00	Retail Sale - Online Portal	Credit	Retail Income	70340
+2024-08-20 00:00:00	Electricity Bill	Debit	Utilities	8119
+2024-08-21 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	27454
+2024-08-23 00:00:00	Retail Sale - Online Portal	Credit	Retail Income	63306
+2024-08-24 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	119401
+2024-08-25 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	20997
+2024-08-28 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	18614
+2024-09-01 00:00:00	Wholesale Order - Aarti Garments	Credit	Wholesale Income	90851
+2024-09-04 00:00:00	Electricity Bill	Debit	Utilities	7866
+2024-09-04 00:00:00	Internet & Software Subscription	Debit	IT & Software	3686
+2024-09-09 00:00:00	Electricity Bill	Debit	Utilities	7611
+2024-09-11 00:00:00	Salary Payment - Staff	Debit	Salaries	117047
+2024-09-11 00:00:00	Monthly Rent Payment	Debit	Rent	25619
+2024-09-18 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	27247
+2024-09-18 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	20282
+2024-09-18 00:00:00	Wholesale Order - Aarti Garments	Credit	Wholesale Income	103820
+2024-09-19 00:00:00	Export Payment - Order #E1001	Credit	Export Income	150209
+2024-09-20 00:00:00	Monthly Rent Payment	Debit	Rent	25903
+2024-09-24 00:00:00	Monthly Rent Payment	Debit	Rent	24762
+2024-09-26 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	22501
+2024-09-28 00:00:00	Raw Materials - Cotton	Debit	Raw Materials	28080
+2024-10-02 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	14571
+2024-10-03 00:00:00	Order Payment - Global Textiles	Credit	Export Income	161800
+2024-10-06 00:00:00	Festival Bonus - Ganeshotsav	Debit	Bonuses	14230
+2024-10-06 00:00:00	Raw Materials - Buttons	Debit	Raw Materials	38127
+2024-10-08 00:00:00	Festival Bonus - Ganeshotsav	Debit	Bonuses	11605
+2024-10-09 00:00:00	Electricity Bill	Debit	Utilities	8940
+2024-10-12 00:00:00	Internet & Software Subscription	Debit	IT & Software	3535
+2024-10-12 00:00:00	Festival Bonus - Ganeshotsav	Debit	Bonuses	13904
+2024-10-12 00:00:00	Monthly Rent Payment	Debit	Rent	24836
+2024-10-20 00:00:00	Retail Sale - Online Portal	Credit	Retail Income	64643
+2024-10-24 00:00:00	Monthly Rent Payment	Debit	Rent	25312
+2024-10-26 00:00:00	Wholesale Order - Aarti Garments	Credit	Wholesale Income	102651
+2024-10-27 00:00:00	Wholesale Order - Aarti Garments	Credit	Wholesale Income	93929
+2024-10-27 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	84322
+2024-10-28 00:00:00	Raw Materials - Dyes & Threads	Debit	Raw Materials	33160
+2024-10-29 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	29303
+2024-10-29 00:00:00	Internet & Software Subscription	Debit	IT & Software	2762
+2024-10-31 00:00:00	Internet & Software Subscription	Debit	IT & Software	3247
+2024-10-31 00:00:00	Export Payment - Order #E1001	Credit	Export Income	156275
+2024-11-01 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	28686
+2024-11-04 00:00:00	Internet & Software Subscription	Debit	IT & Software	3249
+2024-11-05 00:00:00	Wholesale Order - Aarti Garments	Credit	Wholesale Income	93480
+2024-11-14 00:00:00	Monthly Rent Payment	Debit	Rent	25406
+2024-11-15 00:00:00	Salary Payment - Staff	Debit	Salaries	115378
+2024-11-17 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	95099
+2024-11-17 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	23596
+2024-11-22 00:00:00	Order Payment - Global Textiles	Credit	Export Income	160349
+2024-11-30 00:00:00	Monthly Rent Payment	Debit	Rent	24158
+2024-12-03 00:00:00	Electricity Bill	Debit	Utilities	8020
+2024-12-06 00:00:00	Retail Sale - Online Portal	Credit	Retail Income	73286
+2024-12-08 00:00:00	Salary Payment - Staff	Debit	Salaries	116107
+2024-12-10 00:00:00	Festival Bonus - Ganeshotsav	Debit	Bonuses	16341
+2024-12-12 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	11401
+2024-12-12 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	21927
+2024-12-16 00:00:00	Order Payment - Global Textiles	Credit	Export Income	179108
+2024-12-17 00:00:00	Monthly Rent Payment	Debit	Rent	24521
+2024-12-22 00:00:00	Internet & Software Subscription	Debit	IT & Software	2899
+2025-01-01 00:00:00	Wholesale Order - Aarti Garments	Credit	Wholesale Income	91783
+2025-01-02 00:00:00	Salary Payment - Staff	Debit	Salaries	120593
+2025-01-04 00:00:00	Electricity Bill	Debit	Utilities	7690
+2025-01-05 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	103896
+2025-01-09 00:00:00	Monthly Rent Payment	Debit	Rent	24419
+2025-01-10 00:00:00	Salary Payment - Staff	Debit	Salaries	121007
+2025-01-11 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	26869
+2025-01-11 00:00:00	Electricity Bill	Debit	Utilities	7511
+2025-01-15 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	25299
+2025-01-16 00:00:00	Wholesale Order - Aarti Garments	Credit	Wholesale Income	91111
+2025-01-16 00:00:00	Export Payment - Order #E1001	Credit	Export Income	167675
+2025-01-17 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	90452
+2025-01-20 00:00:00	Internet & Software Subscription	Debit	IT & Software	3646
+2025-01-21 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	24895
+2025-01-23 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	110271
+2025-01-23 00:00:00	Monthly Rent Payment	Debit	Rent	24930
+2025-01-25 00:00:00	Monthly Rent Payment	Debit	Rent	25114
+2025-01-26 00:00:00	Festival Bonus - Ganeshotsav	Debit	Bonuses	13665
+2025-01-26 00:00:00	Export Payment - Order #E1001	Credit	Export Income	151396
+2025-01-28 00:00:00	Electricity Bill	Debit	Utilities	8470
+2025-01-29 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	99314
+2025-01-30 00:00:00	Retail Sale - Online Portal	Credit	Retail Income	72290
+2025-01-30 00:00:00	Monthly Rent Payment	Debit	Rent	25424
+2025-02-01 00:00:00	Monthly Rent Payment	Debit	Rent	24376
+2025-02-01 00:00:00	Raw Materials - Buttons	Debit	Raw Materials	47456
+2025-02-05 00:00:00	Festival Bonus - Ganeshotsav	Debit	Bonuses	18194
+2025-02-08 00:00:00	Salary Payment - Staff	Debit	Salaries	121513
+2025-02-12 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	118843
+2025-02-14 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	21691
+2025-02-14 00:00:00	Internet & Software Subscription	Debit	IT & Software	3366
+2025-02-15 00:00:00	Raw Materials - Zippers	Debit	Raw Materials	38407
+2025-02-16 00:00:00	Monthly Rent Payment	Debit	Rent	25381
+2025-02-19 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	93726
+2025-02-19 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	87304
+2025-02-19 00:00:00	Festival Bonus - Ganeshotsav	Debit	Bonuses	14004
+2025-02-19 00:00:00	Raw Materials - Dyes & Threads	Debit	Raw Materials	24318
+2025-02-19 00:00:00	Salary Payment - Staff	Debit	Salaries	124069
+2025-02-21 00:00:00	Electricity Bill	Debit	Utilities	7663
+2025-02-23 00:00:00	Raw Materials - Zippers	Debit	Raw Materials	35979
+2025-02-23 00:00:00	Export Payment - Order #E1001	Credit	Export Income	173898
+2025-02-23 00:00:00	Monthly Rent Payment	Debit	Rent	24676
+2025-02-24 00:00:00	Salary Payment - Staff	Debit	Salaries	122732
+2025-02-24 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	91096
+2025-02-26 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	29279
+2025-03-03 00:00:00	Electricity Bill	Debit	Utilities	8964
+2025-03-03 00:00:00	Monthly Rent Payment	Debit	Rent	25453
+2025-03-06 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	27034
+2025-03-09 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	29698
+2025-03-09 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	23596
+2025-03-10 00:00:00	Electricity Bill	Debit	Utilities	7909
+2025-03-10 00:00:00	Retail Sale - Online Portal	Credit	Retail Income	68011
+2025-03-11 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	22313
+2025-03-12 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	28456
+2025-03-13 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	84764
+2025-03-20 00:00:00	Order Payment - Global Textiles	Credit	Export Income	174270
+2025-03-21 00:00:00	Internet & Software Subscription	Debit	IT & Software	3594
+2025-03-21 00:00:00	Wholesale Order - Aarti Garments	Credit	Wholesale Income	103958
+2025-03-24 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	28739
+2025-03-26 00:00:00	Festival Bonus - Ganeshotsav	Debit	Bonuses	15814
+2025-03-30 00:00:00	Wholesale Order - Aarti Garments	Credit	Wholesale Income	99845
+2025-04-01 00:00:00	Salary Payment - Staff	Debit	Salaries	118316
+2025-04-02 00:00:00	Festival Bonus - Ganeshotsav	Debit	Bonuses	18510
+2025-04-04 00:00:00	Monthly Rent Payment	Debit	Rent	25586
+2025-04-09 00:00:00	Raw Materials - Buttons	Debit	Raw Materials	41821
+2025-04-10 00:00:00	Monthly Rent Payment	Debit	Rent	24798
+2025-04-12 00:00:00	Monthly Rent Payment	Debit	Rent	24196
+2025-04-14 00:00:00	Internet & Software Subscription	Debit	IT & Software	3676
+2025-04-14 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	29297
+2025-04-15 00:00:00	Monthly Rent Payment	Debit	Rent	25646
+2025-04-20 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	22327
+2025-04-26 00:00:00	Internet & Software Subscription	Debit	IT & Software	2820
+2025-05-02 00:00:00	Monthly Rent Payment	Debit	Rent	25856
+2025-05-04 00:00:00	Salary Payment - Staff	Debit	Salaries	122447
+2025-05-10 00:00:00	Wholesale Order - Aarti Garments	Credit	Wholesale Income	101913
+2025-05-14 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	11571
+2025-05-17 00:00:00	Raw Materials - Zippers	Debit	Raw Materials	26469
+2025-05-20 00:00:00	Retail Sale - Online Portal	Credit	Retail Income	66633
+2025-05-24 00:00:00	Machine Maintenance	Debit	Repair & Maintenance	17152
+2025-05-26 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	103382
+2025-05-27 00:00:00	Retail Sale - Online Portal	Credit	Retail Income	66531
+2025-05-28 00:00:00	Raw Materials - Dyes & Threads	Debit	Raw Materials	47240
+2025-05-28 00:00:00	Salary Payment - Staff	Debit	Salaries	120541
+2025-05-31 00:00:00	Monthly Rent Payment	Debit	Rent	25405
+2025-06-02 00:00:00	Electricity Bill	Debit	Utilities	8419
+2025-06-02 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	25056
+2025-06-03 00:00:00	Festival Bonus - Ganeshotsav	Debit	Bonuses	19615
+2025-06-03 00:00:00	Monthly Rent Payment	Debit	Rent	24106
+2025-06-03 00:00:00	Electricity Bill	Debit	Utilities	8982
+2025-06-03 00:00:00	Order Payment - Global Textiles	Credit	Export Income	189811
+2025-06-05 00:00:00	Internet & Software Subscription	Debit	IT & Software	3862
+2025-06-07 00:00:00	Wholesale Order - Aarti Garments	Credit	Wholesale Income	96327
+2025-06-08 00:00:00	Export Payment - Order #E1001	Credit	Export Income	176908
+2025-06-11 00:00:00	Salary Payment - Staff	Debit	Salaries	117910
+2025-06-13 00:00:00	Order Payment - Global Textiles	Credit	Export Income	164635
+2025-06-14 00:00:00	Monthly Rent Payment	Debit	Rent	24871
+2025-06-15 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	20295
+2025-06-17 00:00:00	Internet & Software Subscription	Debit	IT & Software	3209
+2025-06-17 00:00:00	Festival Bonus - Ganeshotsav	Debit	Bonuses	13477
+2025-06-17 00:00:00	Wholesale Order - Aarti Garments	Credit	Wholesale Income	103978
+2025-06-21 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	108534
+2025-06-21 00:00:00	Export Payment - Order #E1001	Credit	Export Income	176873
+2025-06-22 00:00:00	Festival Bonus - Ganeshotsav	Debit	Bonuses	17408
+2025-06-27 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	29233
+2025-06-28 00:00:00	Internet & Software Subscription	Debit	IT & Software	2612
+2025-07-01 00:00:00	Salary Payment - Staff	Debit	Salaries	121886
+2025-07-01 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	115755
+2025-07-01 00:00:00	Order Payment - Global Textiles	Credit	Export Income	172742
+2025-07-02 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	111694
+2025-07-04 00:00:00	Internet & Software Subscription	Debit	IT & Software	3504
+2025-07-08 00:00:00	Factory Wall Paint & Safety Work	Debit	Ad-Hoc Repair	23233
+2025-07-10 00:00:00	Monthly Rent Payment	Debit	Rent	24795
+2025-07-10 00:00:00	Monthly Rent Payment	Debit	Rent	24677
+2025-07-13 00:00:00	Monthly Rent Payment	Debit	Rent	25145
+2025-07-16 00:00:00	Retail Sale - Online Portal	Credit	Retail Income	74428
+2025-07-17 00:00:00	Retail Sale - Online Portal	Credit	Retail Income	72463
+2025-07-18 00:00:00	Export Payment - Order #E1001	Credit	Export Income	177740
+2025-07-18 00:00:00	Raw Materials - Zippers	Debit	Raw Materials	40616
+2025-07-19 00:00:00	Purchased Sewing Machine	Debit	Capital Expense	98943
+2025-07-21 00:00:00	Wholesale Order - Aarti Garments	Credit	Wholesale Income	98297
+2025-07-31 00:00:00	Order Payment - Global Textiles	Credit	Export Income	188761
